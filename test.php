@@ -47,3 +47,9 @@ echo strlen($job) . "<br>";
 echo date("d-m-Y"); 
 echo PHP_EOL;
 echo date("l, d F Y") . "<br>";
+
+// WordPress load karne ke liye zaroori hai
+require('wp-load.php');
+
+$post = get_post(1);
+var_dump($post);
